@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+/* ─── Nothing Design System — Light Mode ─── */
+:root {
+  /* Backgrounds & Surfaces */
+  --black: #F5F5F5;
+  --surface: #FFFFFF;
+  --surface-raised: #F0F0F0;
+
+  /* Borders */
+  --border: #E8E8E8;
+  --border-visible: #CCCCCC;
+
+  /* Text */
+  --text-disabled: #999999;
+  --text-secondary: #666666;
+  --text-primary: #1A1A1A;
+  --text-display: #000000;
+
+  /* Accent & Status */
+  --accent: #D71921;
+  --accent-subtle: rgba(215, 25, 33, 0.1);
+  --success: #4A9E5C;
+  --warning: #D4A843;
+  --error: #D71921;
+  --interactive: #007AFF;
+
+  /* Spacing */
+  --space-2xs: 2px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --space-4xl: 96px;
+}
+
+body {
+  background-color: var(--black);
+  color: var(--text-primary);
+  font-family: "Space Grotesk", "DM Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--accent-subtle);
+  color: var(--text-display);
+}
+
+/* ─── Nav ─── */
+.nav-link {
+  font-family: "Space Mono", "JetBrains Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 150ms ease-out;
+}
+.nav-link:hover {
+  color: var(--text-primary);
+}
+
+/* ─── Pill button (primary) ─── */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background-color: var(--text-display);
+  color: var(--surface);
+  font-family: "Space Mono", monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 12px 28px;
+  min-height: 44px;
+  border: none;
+  cursor: pointer;
+  transition: opacity 150ms ease-out;
+}
+.btn-primary:hover {
+  opacity: 0.85;
+}
+.btn-primary:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ─── Pill button (secondary) ─── */
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-visible);
+  font-family: "Space Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  min-height: 40px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: border-color 150ms ease-out, color 150ms ease-out;
+}
+.btn-secondary:hover {
+  border-color: var(--text-primary);
+  color: var(--text-display);
+}
+
+/* ─── Mono label ─── */
+.label-mono {
+  font-family: "Space Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+/* ─── Underline input ─── */
+.input-underline {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border-visible);
+  border-radius: 0;
+  padding: 8px 0;
+  font-family: "Space Mono", monospace;
+  font-size: 14px;
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color 150ms ease-out;
+}
+.input-underline::placeholder {
+  color: var(--text-disabled);
+}
+.input-underline:focus {
+  border-bottom-color: var(--text-primary);
+}
+
+/* ─── Project card ─── */
+.project-card {
+  display: block;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  transition: border-color 150ms ease-out;
+}
+.project-card:hover {
+  border-color: var(--border-visible);
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-visible);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-disabled);
+}

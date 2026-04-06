@@ -1,0 +1,130 @@
+{
+  "id": "arcane-skull",
+  "name": "Arcane Skull",
+  "client": "Arcane Skull Co.",
+  "status": "active",
+  "created": "2026-04-01",
+  "updated": "2026-04-05",
+  "brand": {
+    "name": "Arcane Skull",
+    "tagline": "Ancient wisdom, carved in stone",
+    "colors": {
+      "primary": "#1a1a1a",
+      "secondary": "#c9a96e",
+      "accent": "#f5f0eb"
+    },
+    "voice": ["mystical", "warm", "artisan"]
+  },
+  "content": [
+    {
+      "id": "tiktok-launch-01",
+      "platform": "tiktok",
+      "type": "video",
+      "status": "draft",
+      "en": {
+        "text": "Which skull chose you? 💀✨ Point at the screen and let the crystal decide. Some say the skull finds its keeper — not the other way around. Drop a 💀 if yours arrived in a dream.",
+        "charCount": 183
+      },
+      "cn": {
+        "text": "哪个水晶骷髅选择了你？💀✨ 指向屏幕，让水晶来决定。有人说是骷髅找到了它的守护者——而不是反过来。如果你梦到了它，请留下一个💀。",
+        "charCount": 65
+      },
+      "pillar": "Intention, not impulse",
+      "notes": "Pair with video of 3 skulls on dark velvet. Slow reveal, candle lighting. Use trending mystical audio.",
+      "videoProposal": "15-second vertical video. Opens on a black velvet surface, three crystal skulls barely visible in darkness. A hand lights a single candle — warm glow slowly reveals the skulls one by one. Camera holds on each for 2 seconds: amethyst, obsidian, rose quartz. Final frame: all three glowing, text overlay fades in: 'Which one chose you?' Trending mystical/ambient audio. End with tap-to-choose CTA overlay pointing at the three skulls.",
+      "imageProposal": "A dark, moody thumbnail image of three crystal skulls arranged in a triangle on black velvet. Single candle flame between them casting warm amber light. Shot from slightly above at 30° angle. Shallow depth of field — center skull (obsidian) sharp, outer two softly blurred. No text. Aspect ratio 9:16 for TikTok cover."
+    },
+    {
+      "id": "instagram-product-02",
+      "platform": "instagram",
+      "type": "post",
+      "status": "approved",
+      "en": {
+        "text": "Every mark tells a story. This obsidian skull carries 300 million years of volcanic memory — carved by hand, finished in silence. No two are the same. No two should be.\n\n#CrystalSkull #ObsidianHealing #ArtisanCraft #ArcaneSkull",
+        "charCount": 234
+      },
+      "cn": {
+        "text": "每一道纹路都在诉说故事。这颗黑曜石骷髅承载着3亿年的火山记忆——手工雕刻，静默完成。没有两颗是相同的，也不应该相同。\n\n#水晶骷髅 #黑曜石 #手工艺品 #ArcaneSkull",
+        "charCount": 78
+      },
+      "pillar": "Ancient meets modern",
+      "notes": "Hero shot on black marble surface. Dramatic side lighting. No product text overlay.",
+      "videoProposal": "10-second Reel. Macro lens, slow dolly across the obsidian skull's surface — catching the volcanic glass texture, natural inclusions, and hand-carved details. No cuts, single continuous movement. Natural ambient sound (stone on stone, slight echo). Text overlay at 6s: '300 million years in the making.' End on the full skull pulled back, resting on black marble. No music — let the silence and materiality speak.",
+      "imageProposal": "Single obsidian skull centered on polished black marble slab. Hard side lighting from the left creating a dramatic shadow and highlighting the glassy volcanic surface texture. Completely black background. The skull's natural purple-green sheen should be visible where light catches the obsidian. Shot at eye level, straight on. Square 1:1 for Instagram grid. High contrast, editorial quality. No props, no text."
+    },
+    {
+      "id": "linkedin-brand-03",
+      "platform": "linkedin",
+      "type": "article",
+      "status": "draft",
+      "en": {
+        "text": "We started Arcane Skull because we believed ritual objects shouldn't be mass-produced.\n\nEvery skull we carry is hand-sourced, hand-carved, and hand-selected. Our team travels to quarries in Brazil, Mexico, and Madagascar to find the stones that have something to say.\n\nThis isn't just product curation. It's a practice.\n\nIf you're building a brand around intentionality — I'd love to connect.",
+        "charCount": 392
+      },
+      "cn": {
+        "text": "我们创立Arcane Skull，因为我们相信仪式物品不应该被批量生产。\n\n我们的每一颗骷髅都是手工选材、手工雕刻、手工挑选的。我们的团队前往巴西、墨西哥和马达加斯加的采石场，寻找有话要说的石头。\n\n这不仅仅是产品策展，这是一种修行。\n\n如果你在构建一个以意图为核心的品牌——很乐意与你连接。",
+        "charCount": 120
+      },
+      "pillar": "Founder story",
+      "notes": "Founder photo or behind-the-scenes quarry image. Professional but warm tone."
+    },
+    {
+      "id": "xiaohongshu-lifestyle-04",
+      "platform": "xiaohongshu",
+      "type": "post",
+      "status": "published",
+      "en": {
+        "text": "Morning ritual with my rose quartz skull ☀️💕 She sits on my desk while I journal, and honestly? The energy shift is real. Crystal energy isn't magic — it's intention made physical.\n\nSave this if you're building your own sacred space ✨",
+        "charCount": 232
+      },
+      "cn": {
+        "text": "和我的粉晶骷髅共度清晨 ☀️💕 她就放在我写日记时的桌上，说真的？能量的转变是真实的。水晶能量不是魔法——它是意图的具象化。\n\n如果你也在打造自己的神圣空间，收藏这篇 ✨\n\n#水晶骷髅 #粉晶 #晨间仪式 #神圣空间 #小红书好物",
+        "charCount": 92
+      },
+      "pillar": "Lifestyle integration",
+      "notes": "Aesthetic flat lay: skull, crystals, journal, morning coffee. Warm golden hour lighting. Very 小红书 aesthetic.",
+      "videoProposal": "20-second vertical video. Morning golden hour light streaming through a window. POV: hands placing a rose quartz skull on a wooden desk beside an open journal and a steaming coffee cup. Slow, deliberate movements. Camera tilts up to reveal the full desk setup — crystals, dried flowers, a pen. Soft piano or lo-fi background. Text overlays at key moments: '早安仪式' (Morning ritual) at 3s, '意图的力量' (Power of intention) at 12s. Warm, intimate, diaristic feel.",
+      "imageProposal": "Overhead flat lay on a light wood desk. Rose quartz skull as the anchor piece, slightly off-center left. Surrounding objects: open leather journal with handwriting visible, a brass pen, small crystal cluster, dried eucalyptus sprig, ceramic coffee cup with latte art. Morning golden hour light casting long warm shadows from the right. Muted, warm color palette — think 小红书 lifestyle aesthetic. Vertical 3:4 aspect ratio. Styled but not over-styled — should feel like a real morning, not a catalog."
+    },
+    {
+      "id": "x-community-05",
+      "platform": "x",
+      "type": "post",
+      "status": "draft",
+      "en": {
+        "text": "hot take: the best crystals aren't the prettiest ones\n\nthey're the ones that feel right when you hold them\n\nyour nervous system knows before your eyes do 💀",
+        "charCount": 152
+      },
+      "cn": {
+        "text": "热点观点：最好的水晶不是最漂亮的那些\n\n而是你握住时感觉对的那些\n\n你的神经系统在眼睛之前就知道了 💀",
+        "charCount": 52
+      },
+      "pillar": "Intuition over aesthetics",
+      "notes": "No image needed. Pure text play. Post during evening hours US time for max engagement.",
+      "imageProposal": "Close-up of a hand holding a rough, unpolished crystal skull — not the prettiest specimen, visibly raw with natural fractures and cloudiness. Shot against a neutral gray background. The hand is relaxed, intimate. Focus on the texture contrast between skin and raw stone. Conveys the idea that beauty isn't about polish. Muted, desaturated tones. Square 1:1. Optional: a second version with just the skull on a worn concrete surface, no hand."
+    }
+  ],
+  "strategy": {
+    "summary": "Position Arcane Skull as the premium, intentional choice in the crystal market — not spiritual kitsch, but an artisan brand with roots, provenance, and depth. Target aesthetically-driven buyers aged 25–45 who value ritual, craft, and story. Bridge Eastern and Western audiences through bilingual content and platform-native storytelling.",
+    "audiences": [
+      {
+        "segment": "Western Mystic",
+        "description": "25–38 year old women in the US/UK who practice yoga, journaling, or meditation. Aesthetic-first, Instagram-fluent. Buy for home decor and personal ritual.",
+        "platforms": ["instagram", "tiktok", "x"]
+      },
+      {
+        "segment": "Chinese Collector",
+        "description": "30–45 year old professionals in China/Singapore. Gift buyers and collectors. Prize craftsmanship and provenance. Status-adjacent purchases.",
+        "platforms": ["xiaohongshu", "tiktok"]
+      },
+      {
+        "segment": "Conscious Professional",
+        "description": "35–50 year old entrepreneurs and creatives who value intentionality in business. Desk object buyers. Respond to founder narrative.",
+        "platforms": ["linkedin", "x"]
+      }
+    ],
+    "positioning": "Arcane Skull sits at the intersection of fine craft and spiritual practice. We don't sell crystals — we curate objects with memory. Every piece has a provenance, a character, and a purpose. Not mass market. Not wholesale. Artisan.",
+    "channels": ["TikTok (primary launch)", "Instagram (hero photography)", "小红书 (Chinese market)", "LinkedIn (B2B + founder story)", "X (community + hot takes)"],
+    "doc": "## Strategy Document\n\n### Brand Voice\n\nSpeak like someone who has actually held these stones. **Warm, grounded, slightly mysterious.** Never clinical. Never hustle-culture. The brand voice is what you'd hear from an old artisan who's spent years in quarries — unhurried, certain, rich with earned knowledge.\n\n**Avoid:** \"amazing,\" \"energy healing,\" \"manifest your dreams,\" \"game-changer\"\n\n**Lean into:** provenance, material facts, sensory language, quiet confidence\n\n---\n\n### Content Pillars\n\n1. **Intention, not impulse** — Buying ritual. Why these objects matter and how to choose.\n2. **Ancient meets modern** — Geology, history, craft. The real story behind the stone.\n3. **Founder story** — The sourcing journey. Why we started. What we believe.\n4. **Lifestyle integration** — How customers use their skulls in daily life.\n5. **Intuition over aesthetics** — Counter-programming to the \"prettiest wins\" algorithm.\n\n---\n\n### Platform Notes\n\n**TikTok:** Video-first. Short hooks. Trending sounds. Lean into the mystical side but keep it grounded. Comments = community building.\n\n**Instagram:** Photography as the hero. Grid coherence matters. Reels for reach. Stories for intimacy.\n\n**小红书:** Very personal, diary-like tone. \"I\" voice. Lifestyle over product. Save-worthy content.\n\n**LinkedIn:** Founder voice only. B2B relationships. Supply chain transparency. Brand story.\n\n**X:** Opinions. Hot takes. Conversation starters. Don't promote directly.\n\n---\n\n### Launch Sequence\n\n1. Week 1: TikTok teaser (\"which skull chose you\")\n2. Week 2: Instagram hero photography drop\n3. Week 3: 小红书 lifestyle integration posts\n4. Week 4: LinkedIn founder story\n5. Ongoing: X community building + X posts weekly"
+  }
+}
